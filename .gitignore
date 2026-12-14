@@ -64,6 +64,9 @@ logs/
 # FastAPI / uvicorn runtime files
 .uvicorn/
 
+# Local Docker Compose configuration
+docker-compose.yml
+
 # Jupyter Notebook
 .ipynb_checkpoints/
 
